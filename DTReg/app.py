@@ -51,7 +51,13 @@ st.title("Car Price Prediction")
 st.write("Decision Tree Regression Project")
 
 # ---------------- LOAD DATA ----------------
-df = pd.read_csv("data/CarPrice_Assignment.csv")
+import os
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+file_path = os.path.join(BASE_DIR, "data", "CarPrice_Assignment.csv")
+
+df = pd.read_csv(file_path)
 
 # ---------------- DATASET PREVIEW ----------------
 st.subheader("Dataset Preview")
